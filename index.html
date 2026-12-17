@@ -174,6 +174,34 @@
         </div>
     </div>
 
+    <!-- Mobile bottom navigation (shown up to 899px instead of the drawer) -->
+    <nav class="mobile-bottom-nav" aria-label="Section navigation">
+        <a href="#about" class="nav-link mbn-link" aria-label="About">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0114 0"/></svg>
+            <span>About</span>
+        </a>
+        <a href="#experience" class="nav-link mbn-link" aria-label="Experience">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2M3 12h18"/></svg>
+            <span>Work</span>
+        </a>
+        <a href="#projects" class="nav-link mbn-link" aria-label="Projects">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>
+            <span>Projects</span>
+        </a>
+        <a href="#skills" class="nav-link mbn-link" aria-label="Skills">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>
+            <span>Skills</span>
+        </a>
+        <a href="#achievements" class="nav-link mbn-link" aria-label="Achievements">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 4h8v5a4 4 0 01-8 0zM8 6H5a2 2 0 002 4h1M16 6h3a2 2 0 01-2 4h-1M12 13v4M9 21h6M10 17h4"/></svg>
+            <span>Awards</span>
+        </a>
+        <a href="#contact" class="nav-link mbn-link" aria-label="Contact">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            <span>Contact</span>
+        </a>
+    </nav>
+
     <main id="main-content">
         <div class="scroll-progress-container" aria-hidden="true">
             <div class="scroll-progress-bar"></div>
@@ -317,61 +345,29 @@
             <div class="section-inner about-grid">
                 <div class="about-visual">
                     <div class="portrait-frame">
-                        <div class="portrait-scan" aria-hidden="true"></div>
                         <img src="venkat-portrait.webp" alt="Venkata Narayana G V" width="720" height="720" loading="lazy" decoding="async">
-                        <div class="portrait-hud" aria-hidden="true">
-                            <span class="portrait-tag">SUBJECT // VN-01</span>
-                            <span class="portrait-tag">CHENNAI · IN</span>
-                        </div>
                     </div>
-                    <div class="portrait-status">
-                        <span class="status-dot"></span>
-                        Currently at Tiny Magiq Innovations
-                    </div>
+                    <dl class="about-identity" aria-label="Identity">
+                        <div class="about-identity-row"><dt>Current</dt><dd>Forward Deployed Engineer Intern, Tiny Magiq Innovations</dd></div>
+                        <div class="about-identity-row"><dt>Team</dt><dd>Lead, A2Z CREATORS</dd></div>
+                        <div class="about-identity-row"><dt>Seva</dt><dd>Service Coordinator and IT Coordinator, Valasaravakkam Samithi</dd></div>
+                        <div class="about-identity-row"><dt>Location</dt><dd>Chennai, India</dd></div>
+                    </dl>
                 </div>
 
                 <div class="about-copy">
-                    <span class="section-kicker">01 · Profile</span>
-                    <h2 id="about-title" class="section-title">I turn messy workflows into shipped software.</h2>
-                    <div class="section-rule title-rule" aria-hidden="true"></div>
-                    <p>I'm a <strong>Forward Deployed Engineer</strong> who works where engineering meets the customer. At Tiny Magiq Innovations I was assigned to <strong>Team Everest</strong>, an NGO running scholarship programmes, and owned <strong>Centralize</strong> end to end — from a single-form OCR tool to a centralized document-intelligence platform.</p>
-                    <details class="m-expand about-more" open>
-                        <summary class="m-expand-summary">Read the full profile<span class="m-expand-icon" aria-hidden="true"></span></summary>
-                        <div class="m-expand-body">
-                            <p>That meant understanding the requirement on-site, rebuilding the pipeline around real workflows, and handing over a validated deployment with documentation. Before that, I trained on <strong>Zoho Catalyst</strong> at Zoho Corporation — React, Node.js and serverless data services — learning how business workflow applications are put together.</p>
-                            <p>I care about the last mile: access control, retries, observability, and interfaces the client's team can actually run without me.</p>
-                        </div>
-                    </details>
-
-                    <div class="about-tags">
-                        <span class="tag-chip">Forward Deployed</span>
-                        <span class="tag-chip tag-chip-cyan">AI / OCR</span>
-                        <span class="tag-chip">Full-Stack</span>
-                        <span class="tag-chip tag-chip-cyan">Production Delivery</span>
-                    </div>
+                    <span class="section-kicker">01 · About me</span>
+                    <h2 id="about-title" class="section-title">Forward Deployed Engineer Intern.</h2>
+                    <p class="about-lead">I’m Venkata Narayana G V. I completed my B.Tech in Information Technology from Meenakshi College of Engineering in 2025, and I am currently a Forward Deployed Engineer Intern at <strong>Tiny Magiq Innovations</strong>, Chennai.</p>
+                    <p>Before Tiny Magiq, I worked as a Web Development Intern at Eagle Tech IT Solutions, where I built responsive websites, and later trained at Zoho as an Incubation Trainee on Zoho Catalyst, learning React, Node.js, REST APIs, Zoho CRM, Data Store, and Authentication.</p>
+                    <p>At <strong>Tiny Magiq Innovations</strong>, my first client project was with <strong>Team Everest NGO</strong>. I worked on-site with their team twice a week and worked on <strong>Centralize</strong>, a document-intelligence platform for handwritten scholarship forms, with batch upload, any-form templates, document status tracking, Excel export, and Admin/User role-based access. The project was documented and handed over in November 2026.</p>
+                    <p>I also build full-stack and AI projects outside client work, including a Medical Camp Portal, Harmonix Musicals, and the <strong>Valasaravakkam Samithi</strong> website. I lead the hackathon team <strong>A2Z CREATORS</strong>; we ranked 14th among 50 finalist teams at TechCircuit.</p>
+                    <p>At Paytm Build for India, Chennai, we worked on <strong>HarvestWise</strong>, a voice assistant for fruit and vegetable shops that uses weather data, sales history, and inventory to suggest what items to buy each morning. It is designed to learn from 30 days of shop data to improve prediction accuracy, support inventory management, and make daily assistance easy through WhatsApp voice interaction.</p>
+                    <p>Beyond my professional work, I am the Service Coordinator and IT Coordinator of <strong>Valasaravakkam Samithi</strong>, Sri Sathya Sai Seva Organisation, where I help organise bhajans, medical camps, Narayana Seva, and community outreach, and maintain the Samithi’s digital presence. I also enjoy opening, examining, and repairing electronic devices, participating in hackathons and AI events, and joining community running events.</p>
+                    <p>I am now looking for Forward Deployed Engineer roles where I can work directly with users and build AI and full-stack systems for real operational problems.</p>
                 </div>
             </div>
 
-            <div class="section-inner">
-                <div class="stat-strip">
-                    <div class="stat-card">
-                        <span class="stat-value" data-count="2" data-pad="2">02</span>
-                        <span class="stat-label">Live products</span>
-                    </div>
-                    <div class="stat-card">
-                        <span class="stat-value" data-count="108">108</span>
-                        <span class="stat-label">Files per OCR batch</span>
-                    </div>
-                    <div class="stat-card">
-                        <span class="stat-value">17→5</span>
-                        <span class="stat-label">Docker services consolidated</span>
-                    </div>
-                    <div class="stat-card">
-                        <span class="stat-value">Nov 2026</span>
-                        <span class="stat-label">Client handover delivered</span>
-                    </div>
-                </div>
-            </div>
         </section>
 
         <!-- ================= CAPABILITIES ================= -->
@@ -541,6 +537,7 @@
                     <button type="button" class="project-dot is-active" aria-label="Show Centralize — OCR and Document Intelligence" aria-current="true"></button>
                     <button type="button" class="project-dot" aria-label="Show Medical Camp Portal"></button>
                     <button type="button" class="project-dot" aria-label="Show Harmonix Musicals"></button>
+                    <button type="button" class="project-dot" aria-label="Show Valasaravakkam Samithi Website"></button>
                 </div>
 
                 <div class="projects-grid">
@@ -649,33 +646,20 @@
                                     <span class="project-url"><span class="project-url-dot"></span>medical-camp.onslate.in</span>
                                 </div>
                             </div>
-                            <div class="project-preview" aria-hidden="true">
-                                <div class="preview-window">
-                                    <div class="preview-chrome">
-                                        <span class="preview-dot red"></span><span class="preview-dot amber"></span><span class="preview-dot green"></span>
-                                        <span class="preview-url">medical-camp.onslate.in/camps</span>
+                            <div class="project-preview">
+                                <a class="preview-live-link" href="https://medical-camp.onslate.in/camps" target="_blank" rel="noopener noreferrer" aria-label="Open the live Medical Camp Portal in a new tab">
+                                    <div class="preview-window">
+                                        <div class="preview-chrome">
+                                            <span class="preview-dot red"></span><span class="preview-dot amber"></span><span class="preview-dot green"></span>
+                                            <span class="preview-url">medical-camp.onslate.in</span>
+                                        </div>
+                                        <div class="preview-live">
+                                            <img src="preview-medical-camp.webp" alt="Screenshot of the live Medical Camp Portal" loading="lazy" decoding="async" width="1200" height="750">
+                                        </div>
+                                        <div class="preview-scan"></div>
                                     </div>
-                                    <div class="preview-body">
-                                        <div class="preview-topbar">
-                                            <span class="preview-emblem">+</span>
-                                            <span class="preview-brand">Medical Camp</span>
-                                            <span class="preview-chip">STAFF</span>
-                                        </div>
-                                        <div class="preview-tabs"><span class="active">Camps</span><span>Patients</span><span>Visits</span></div>
-                                        <div class="preview-stats">
-                                            <div class="preview-stat"><span class="preview-stat-label">Camps</span><span class="preview-stat-value">24</span></div>
-                                            <div class="preview-stat"><span class="preview-stat-label">Patients</span><span class="preview-stat-value">1.2k</span></div>
-                                            <div class="preview-stat"><span class="preview-stat-label">Visits</span><span class="preview-stat-value">3.4k</span></div>
-                                        </div>
-                                        <div class="preview-list">
-                                            <div class="preview-row"><span class="preview-row-dot"></span><span class="preview-row-line"></span><span class="preview-row-pill">Scheduled</span></div>
-                                            <div class="preview-row"><span class="preview-row-dot"></span><span class="preview-row-line short"></span><span class="preview-row-pill ok">Completed</span></div>
-                                            <div class="preview-row"><span class="preview-row-dot"></span><span class="preview-row-line"></span><span class="preview-row-pill">Ongoing</span></div>
-                                        </div>
-                                    </div>
-                                    <div class="preview-scan"></div>
-                                </div>
-                                <p class="preview-caption">Product UI preview</p>
+                                </a>
+                                <p class="preview-caption">Live site preview</p>
                             </div>
                         </div>
                     </article>
@@ -713,29 +697,76 @@
                                     <span class="project-url"><span class="project-url-dot"></span>harmonix-musicals.vercel.app</span>
                                 </div>
                             </div>
-                            <div class="project-preview" aria-hidden="true">
-                                <div class="preview-window">
-                                    <div class="preview-chrome">
-                                        <span class="preview-dot red"></span><span class="preview-dot amber"></span><span class="preview-dot green"></span>
-                                        <span class="preview-url">harmonix-musicals.vercel.app/admin</span>
-                                    </div>
-                                    <div class="preview-body">
-                                        <div class="preview-topbar">
-                                            <span class="preview-emblem violet">H</span>
-                                            <span class="preview-brand">Harmonix</span>
-                                            <span class="preview-chip">ADMIN</span>
+                            <div class="project-preview">
+                                <a class="preview-live-link" href="https://harmonix-musicals.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Harmonix Musicals live site in a new tab">
+                                    <div class="preview-window">
+                                        <div class="preview-chrome">
+                                            <span class="preview-dot red"></span><span class="preview-dot amber"></span><span class="preview-dot green"></span>
+                                            <span class="preview-url">harmonix-musicals.vercel.app</span>
                                         </div>
-                                        <div class="preview-tabs"><span class="active">Content</span><span>Users</span><span>Settings</span></div>
-                                        <div class="preview-list">
-                                            <div class="preview-row"><span class="preview-row-dot"></span><span class="preview-row-line"></span><span class="preview-row-pill ok">Published</span></div>
-                                            <div class="preview-row"><span class="preview-row-dot"></span><span class="preview-row-line short"></span><span class="preview-row-pill ok">Published</span></div>
-                                            <div class="preview-row"><span class="preview-row-dot"></span><span class="preview-row-line"></span><span class="preview-row-pill warn">Draft</span></div>
-                                            <div class="preview-row"><span class="preview-row-dot"></span><span class="preview-row-line short"></span><span class="preview-row-pill">Scheduled</span></div>
+                                        <div class="preview-live">
+                                            <img src="preview-harmonix.webp" alt="Screenshot of the live Harmonix Musicals website" loading="lazy" decoding="async" width="1200" height="750">
                                         </div>
+                                        <div class="preview-scan"></div>
                                     </div>
-                                    <div class="preview-scan"></div>
+                                </a>
+                                <p class="preview-caption">Live site preview</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Valasaravakkam Samithi -->
+                    <article class="project-card project-wide stagger-item delay-300" aria-labelledby="samithi-title">
+                        <div class="project-topbar cyan" aria-hidden="true"></div>
+                        <div class="project-wide-grid">
+                            <div class="project-copy">
+                                <div class="project-badges">
+                                    <span class="badge-live"><span class="badge-live-dot"></span>Live</span>
+                                    <span class="project-kicker">Community Website</span>
+                                    <span class="project-kicker">Service + IT Coordinator</span>
                                 </div>
-                                <p class="preview-caption">Admin dashboard preview</p>
+                                <h3 id="samithi-title">Valasaravakkam Samithi Website</h3>
+                                <p class="project-desc">A community website for Valasaravakkam Samithi, Sri Sathya Sai Seva Organisation, Chennai — bringing together seva activities, weekly bhajans, Balvikas, events, memories, coordinators, and contact information in one public place.</p>
+                                <details class="m-expand project-more" open>
+                                    <summary class="m-expand-summary">My role &amp; feature highlights<span class="m-expand-icon" aria-hidden="true"></span></summary>
+                                    <div class="m-expand-body">
+                                        <div class="case-study">
+                                            <div class="case-row">
+                                                <span class="case-label">My role</span>
+                                                <p>Service Coordinator and IT Coordinator — organising seva activities and maintaining the Samithi’s digital presence, website content, event updates, and online communication.</p>
+                                            </div>
+                                        </div>
+                                        <ul class="feature-list">
+                                            <li>Public pages for services, activities, events, memories, coordinators, about, FAQ, and contact</li>
+                                            <li>Covers bhajans, Balvikas, Narayana Seva, medical camps, Sai Protein, study circle, and temple cleaning</li>
+                                            <li>Helps devotees and visitors discover programmes, timings, location, and ways to participate</li>
+                                        </ul>
+                                    </div>
+                                </details>
+                                <div class="card-tags">
+                                    <span>Website</span><span>Community Updates</span><span>Content Management</span>
+                                </div>
+                                <div class="project-foot">
+                                    <a href="https://samithi.onslate.in/" target="_blank" rel="noopener noreferrer" class="btn-primary-fx btn-sm" data-magnetic aria-label="Visit the Valasaravakkam Samithi website in a new tab">
+                                        Visit live site <span aria-hidden="true">↗</span>
+                                    </a>
+                                    <span class="project-url"><span class="project-url-dot"></span>samithi.onslate.in</span>
+                                </div>
+                            </div>
+                            <div class="project-preview">
+                                <a class="preview-live-link" href="https://samithi.onslate.in/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Valasaravakkam Samithi website in a new tab">
+                                    <div class="preview-window">
+                                        <div class="preview-chrome">
+                                            <span class="preview-dot red"></span><span class="preview-dot amber"></span><span class="preview-dot green"></span>
+                                            <span class="preview-url">samithi.onslate.in</span>
+                                        </div>
+                                        <div class="preview-live">
+                                            <img src="preview-samithi.webp?v=2" alt="Screenshot of the live Valasaravakkam Samithi website" loading="lazy" decoding="async" width="1200" height="750">
+                                        </div>
+                                        <div class="preview-scan"></div>
+                                    </div>
+                                </a>
+                                <p class="preview-caption">Live site preview</p>
                             </div>
                         </div>
                     </article>
@@ -973,7 +1004,7 @@
                         <h3>Service Coordination</h3>
                         <p>Service Coordinator at Valasaravakkam Samithi, Sri Sathya Sai Seva Organisation — organising weekly bhajans, medical camps and outreach programmes.</p>
                         <div class="interest-links">
-                            <a href="https://valasaravakkam-samithi.vercel.app/" target="_blank" rel="noopener noreferrer">Samithi site ↗</a>
+                            <a href="https://samithi.onslate.in/" target="_blank" rel="noopener noreferrer">Samithi site ↗</a>
                             <a href="https://medical-camp.onslate.in/camps" target="_blank" rel="noopener noreferrer">Medical Camp ↗</a>
                         </div>
                     </article>
